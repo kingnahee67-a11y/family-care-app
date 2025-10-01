@@ -1,0 +1,6 @@
+# Supabase Configuration
+# คัดลอกค่าเหล่านี้จาก Supabase Dashboard > Settings > API
+VITE_SUPABASE_URL=https://your-project-ref.supabase.co
+VITE_SUPABASE_ANON_KEY=your-anon-key-here
+
+# สำหรับการใช้งานจริง ให้เปลี่ยนชื่อไฟล์เป็น .env.local

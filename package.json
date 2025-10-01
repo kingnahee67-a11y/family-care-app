@@ -1,0 +1,55 @@
+{
+  "name": "family-care-app",
+  "version": "1.0.0",
+  "description": "Family Care - แอปสุขภาพสำหรับผู้สูงอายุและครอบครัว",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "lucide-react": "^0.263.1",
+    "recharts": "^2.8.0",
+    "motion": "^10.16.0",
+    "react-hook-form": "^7.45.0",
+    "sonner": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "@types/node": "^20.0.0",
+    "@vitejs/plugin-react": "^4.2.1",
+    "typescript": "^5.0.0",
+    "vite": "^5.0.0",
+    "tailwindcss": "^4.0.0-beta.1",
+    "autoprefixer": "^10.0.0",
+    "eslint": "^8.0.0",
+    "eslint-plugin-react-hooks": "^4.6.0",
+    "eslint-plugin-react-refresh": "^0.4.5"
+  },
+  "keywords": [
+    "healthcare",
+    "elderly care",
+    "family",
+    "health tracking",
+    "exercise",
+    "supabase",
+    "react",
+    "vite"
+  ],
+  "author": "Family Care Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kingnahee67-a11y/family-care-app.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kingnahee67-a11y/family-care-app/issues"
+  },
+  "homepage": "https://kingnahee67-a11y.github.io/family-care-app/"
+}
